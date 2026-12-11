@@ -3,27 +3,27 @@
   <text x="20" y="28" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="16" font-weight="600" fill="#70a5fd">Most Used Languages</text>
   <g>
     <rect x="20" y="48" width="764" height="8" rx="4" fill="#2f3146"/>
-    <rect x="20.00" y="48" width="537.93" height="8" fill="#3572A5"/>
-    <rect x="557.93" y="48" width="56.46" height="8" fill="#e34c26"/>
-    <rect x="614.39" y="48" width="51.13" height="8" fill="#427819"/>
-    <rect x="665.52" y="48" width="34.62" height="8" fill="#00ADD8"/>
-    <rect x="700.14" y="48" width="26.82" height="8" fill="#89e051"/>
-    <rect x="726.97" y="48" width="20.46" height="8" fill="#DA5B0B"/>
-    <rect x="747.43" y="48" width="19.04" height="8" fill="#f1e05a"/>
-    <rect x="766.47" y="48" width="17.53" height="8" fill="#663399"/>
+    <rect x="20.00" y="48" width="537.47" height="8" fill="#3572A5"/>
+    <rect x="557.47" y="48" width="56.40" height="8" fill="#e34c26"/>
+    <rect x="613.87" y="48" width="51.07" height="8" fill="#427819"/>
+    <rect x="664.94" y="48" width="34.58" height="8" fill="#00ADD8"/>
+    <rect x="699.52" y="48" width="27.51" height="8" fill="#89e051"/>
+    <rect x="727.03" y="48" width="20.44" height="8" fill="#DA5B0B"/>
+    <rect x="747.47" y="48" width="19.02" height="8" fill="#f1e05a"/>
+    <rect x="766.49" y="48" width="17.51" height="8" fill="#663399"/>
     <rect x="20" y="48" width="764" height="8" rx="4" fill="none" stroke="#1a1b27"/>
   </g>
   <g>
     <circle cx="25" cy="76" r="5" fill="#3572A5"/>
-    <text x="36" y="80" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="12" font-weight="400" fill="#38bdae">Python 70.41%</text>
+    <text x="36" y="80" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="12" font-weight="400" fill="#38bdae">Python 70.35%</text>
   </g>
   <g>
     <circle cx="25" cy="100" r="5" fill="#e34c26"/>
-    <text x="36" y="104" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="12" font-weight="400" fill="#38bdae">HTML 7.39%</text>
+    <text x="36" y="104" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="12" font-weight="400" fill="#38bdae">HTML 7.38%</text>
   </g>
   <g>
     <circle cx="216" cy="76" r="5" fill="#427819"/>
-    <text x="227" y="80" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="12" font-weight="400" fill="#38bdae">Makefile 6.69%</text>
+    <text x="227" y="80" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="12" font-weight="400" fill="#38bdae">Makefile 6.68%</text>
   </g>
   <g>
     <circle cx="216" cy="100" r="5" fill="#00ADD8"/>
@@ -31,7 +31,7 @@
   </g>
   <g>
     <circle cx="407" cy="76" r="5" fill="#89e051"/>
-    <text x="418" y="80" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="12" font-weight="400" fill="#38bdae">Shell 3.51%</text>
+    <text x="418" y="80" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="12" font-weight="400" fill="#38bdae">Shell 3.60%</text>
   </g>
   <g>
     <circle cx="407" cy="100" r="5" fill="#DA5B0B"/>
